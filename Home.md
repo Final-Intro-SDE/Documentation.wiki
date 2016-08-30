@@ -13,3 +13,9 @@ The first part of the menu is registration. When clicked, it brings the pop-up s
 ### Registered user
 This shows a list of registered users. There are three tab ie **name of user**, **goal** and **del**.
 When the **name of the user** is clicked, it shows a pop-up to edit the user information. You can also view the history of the health profile.
+
+**Goal**
+Clicking the **goal** tab shows another pop-up to add a goal, view goal history or view **gifts**.
+
+The **gifts** button redirects the app to Runkeeper, where the user logs in to get the distance covered.
+From here the app compares the distance covered with the goal set and awards the user accordingly. It also encourages him with an image message
