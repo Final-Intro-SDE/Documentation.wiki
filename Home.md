@@ -2,6 +2,10 @@
 ## Introduction
 This API is to help runners achieve their running targets by setting a target/goal and linking to an external running API ie Runkeeper. The user can view and edit their current goals and health profiles at any-time, and can also view their history. The app is able to encourage the user when they go to view their achievements.
 
+
+![](https://drive.google.com/open?id=0BypVfSUYAkZ7NVY4T1Nvd3VTeHc)
+
+
 ## How it works
 The user installs the android application on their phone. On opening; they are presented with a welcome message and a menu
 
