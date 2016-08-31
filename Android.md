@@ -27,3 +27,11 @@ _NB:calls made inside methods are directed to: https://hidden-basin-54030.heroku
 |getTotalDistance()| void       |accessToken|retrieves a json array of total distance from Runkeeper|
 |findTotalWalkingDistance()| void|json array of distance run|calculates the distance run, in kilometers|
 |displayToast() | void          |message string|Toast to show messages in a short time popup|
+
+**MyUtils.java class**
+
+This has only one method
+
+| Method Name   | return       | Parameters                  |Description    |
+| ------------- |--------------|-----------------------------|---------------|
+|sendurl()      | String       |target url, http method, data to send|used to make url calls to another service|
