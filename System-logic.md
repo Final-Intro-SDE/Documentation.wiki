@@ -17,9 +17,5 @@ Methods
 |getPersonGol|GET|/goal/{pid}|person id|Json String array|Get a person's goals|
 |distance|GET|/miles/{mls}|data from runkeeper|image path and message|Calculates distance left to achieve goal and motivates user|
 |delPersonGol |DELETE|/goal/{gid}|goal id|Json String array|Delete a particular goal|
-| randInt |  none    | none    |two integers(min, max)| integer|Get a random number withing a range but include range values|
-|               |               |             |               |               |
-|               |               |             |               |               |
-|               |               |             |               |               |
-|               |               |             |               |               |
-|               |               |             |               |               |
+| randInt |  none    | none    |two integers(min, max)| integer|Get a random number within a range but include range values|
+|getImage|  none    | none    |integer|link to flickr|Get an image from flickr|
