@@ -20,3 +20,31 @@ This service is called by the controller service. It involves two API's, ie REST
 |getType|GET|/typ|none|json array of type|Get measure types|
 |updateGoal|PUT|/gol|goal object|goal object|Edit a goal|
 |delGl|DELETE|/gol/{gid}|goal id|List of all people|Delete a particular goal|
+
+###Server service
+This service is responsible for handling all data related requests ie persistence and retrieval related tasks. It talks to the database adaptor. It also contains methods which are used in the persistence and retrieval of data at the database level. It was built basing on SOAP.
+
+In our domain, we have four classes which correspond to the four tables used in our database ie Person, Type, Healthprofile and Goal. The methods used refer to these objects
+
+**Methods**
+
+| Method Name   | return        | Parameters  | Description    |
+| ------------- |-------------- |-------------|---------------|
+|getPersonById|person object|person id|return a person by id|
+|getAll|List of person object|  none|Get all person's in the database|
+|savePerson |person object|person object|save a person|
+|updatePerson|person object|person object|update a person|
+|removePerson|List of person object|person id|delete a person|
+|getHProfByPrsnMeasure|List of h.profile objects|person id, measure type|get a person's h.profile value|
+|getHealthprofByPid|List of h.profile objects|person id|get a person's h.profile|
+|               |               |             |               |               |
+|               |               |             |               |               |
+|               |               |             |               |               |
+|               |               |             |               |               |
+|               |               |             |               |               |
+|               |               |             |               |               |
+|               |               |             |               |               |
+|               |               |             |               |               |
+|               |               |             |               |               |
+|               |               |             |               |               |
+|               |               |             |               |               |
