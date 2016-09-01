@@ -1,5 +1,11 @@
+###Database
+**Domain classes**
+
+In our domain, we have four classes which correspond to the four tables used in our database ie Person, Type, Healthprofile and Goal.
+
+
 ### Client service
-This service is called by the controller service. It involves two API's, ie REST for receiving requests and SOAP for communicating with the server service. 
+This service is called by the controller service. It involves two API's, ie REST for receiving requests and SOAP for communicating with the server service. The link to this service is; https://powerful-refuge-96497.herokuapp.com/sdelab/person 
 
 **PersonCollectionResource.java class**
 **Methods**
@@ -22,9 +28,7 @@ This service is called by the controller service. It involves two API's, ie REST
 |delGl|DELETE|/gol/{gid}|goal id|List of all people|Delete a particular goal|
 
 ###Server service
-This service is responsible for handling all data related requests ie persistence and retrieval related tasks. It talks to the database adaptor. It also contains methods which are used in the persistence and retrieval of data at the database level. It was built basing on SOAP.
-
-In our domain, we have four classes which correspond to the four tables used in our database ie Person, Type, Healthprofile and Goal. The methods used refer to these objects
+This service is responsible for handling all data related requests ie persistence and retrieval related tasks. It talks to the database adaptor. It also contains methods which are used in the persistence and retrieval of data at the database level. It was built basing on SOAP. The link is; https://damp-mesa-63325.herokuapp.com/ws/people?wsdl
 
 **Methods**
 
