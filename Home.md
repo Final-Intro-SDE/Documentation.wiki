@@ -11,3 +11,9 @@ Also the use is able to view, edit and delete the information at anytime.
 
 In this wiki is the documentation of the API.
 
+    Android
+    Data services
+    System logic
+
+
+
