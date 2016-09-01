@@ -37,14 +37,21 @@ In our domain, we have four classes which correspond to the four tables used in 
 |removePerson|List of person object|person id|delete a person|
 |getHProfByPrsnMeasure|List of h.profile objects|person id, measure type|get a person's h.profile value|
 |getHealthprofByPid|List of h.profile objects|person id|get a person's h.profile|
-|               |               |             |               |               |
-|               |               |             |               |               |
-|               |               |             |               |               |
-|               |               |             |               |               |
-|               |               |             |               |               |
-|               |               |             |               |               |
-|               |               |             |               |               |
-|               |               |             |               |               |
-|               |               |             |               |               |
-|               |               |             |               |               |
-|               |               |             |               |               |
+|getHealthProfByPidTid|h.profile object|person id, type id |get a person's h.profile value using type|
+|getHealthById|h.profile object|h.profile id|return a healthprofile by its id|
+|saveHealthprofile|h.profile object|h.profile object|save a user's h.profile|
+|updateHealth|h.profile object|h.profile object|update a user's h.profile|
+|removeHealth|h.profile object|h.profile id|delete a health profile|
+| getAllType|List of measure type objects|none|retrieve all the measure types|
+|getTypeById|Type object|Type id|Get a type by its id|
+|getTypeByString|Type object|Type tag|Get a type by the word describing it|
+|saveType|Type object|Type object|Save a Type object|
+|updateType|Type object|Type object|Update a Type object|
+|removeType|Type object|Type object|Delete a Type object|
+|getAllGoal|List of Goal object|none|Get a list of goals|
+|saveGoal|Goal object|Goal object|save a goal|
+|getGoalById|Goal object|Goal object|Get a goal by its id|
+|updateGoal|Goal object|Goal object|Update a goal|
+|deleteGoal|List of Goal object|goal id|Delete a goal|
+|getGoalByPid|List of Goal object|pesron id|return a list of a user's goals|
+|getAllHealth|List of h.profile object|none|Get a list of h.profiles|
