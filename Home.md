@@ -9,11 +9,13 @@ After  registration, the user is added on the list of registered users. He is th
 To get a goal gift, and motivation, the user is required to login with their runkeeper account and then their running distance is retrieved. This is used to compare and compute with the goal he set and a motivation image from Flickr and message sent to the user.
 Also the use is able to view, edit and delete the information at anytime.
 
-In this wiki is the documentation of the API.
+In this wiki is the documentation of the API. Below are quick links to the pages.
 
-    Android
-    Data services
-    System logic
+[Android (UI)](https://github.com/Final-Intro-SDE/Documentation/wiki/Android)
+
+[Data services](https://github.com/Final-Intro-SDE/Documentation/wiki/Data-services)
+
+[System logic](https://github.com/Final-Intro-SDE/Documentation/wiki/System-logic)
 
 
 
