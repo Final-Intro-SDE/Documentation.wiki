@@ -10,3 +10,4 @@ To get a goal gift, and motivation, the user is required to login with their run
 Also the use is able to view, edit and delete the information at anytime.
 
 In this wiki is the documentation of the API.
+
