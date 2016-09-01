@@ -1,7 +1,7 @@
 ###Database
 **Domain classes**
 
-In our domain, we have four classes which correspond to the four tables used in our database ie Person, Type, Healthprofile and Goal.
+In our domain, we have four classes which correspond to the four tables used in our database ie Person, Type, Healthprofile and Goal. The classes correspond to the table names eg _Person.java_ and the methods involved are the _setter_ and _getter_ methods used in data persistence
 
 
 ### Client service
@@ -79,6 +79,6 @@ It returns the xml below
 </photos>
 </rsp>`
 
-For Runkeeper, there is no direct link since it requires a user to login but an example of the json array produced is shown below;
+For Runkeeper, there is no direct link since it requires a user to login.
 
 
