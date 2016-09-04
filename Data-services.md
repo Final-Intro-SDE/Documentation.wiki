@@ -2,14 +2,25 @@
 
 **Tables**
 
-**Person****Type**
+**Person**---------------------------------------------------------**Type**
 
-| Column   | Data type |size| Key  |     | Column   | Data type       | Key  |
-| -------- | --------- | ------ |------|-----| -------- |---------------- |------|
+| Column   | Data type |size| Key  |     | Column   | Data type|size       | Key  |
+| -------- | --------- | ------ |------|-----| -------- |---------|------- |------|
 |pid|integer|-|primary||tid|integer|-|primary|
 |firstname|varchar|50|-||type|varchar|20|-|
 |lastname|varchar|50|-||measure|varchar|50|-|
 |birthdate|varchar|20|-||
+
+
+**Healthprofile**----------------------------------------------------**Goal**
+
+| Column   | Data type |size| Key  |     | Column   | Data type   |size | Key  |
+| -------- | --------- | ------ |------|-----| -------- |---------| ------- |------|
+|hid|integer|-|primary||gid|integer|-|primary|
+|value|text|-|||goal|text|-|-||||
+|datecreated|text|-|||tid|integer|11|Foreign|
+|tid|integer|11|Foreign||pid|integer|11|Foreign|
+|pid|integer|11|Foreign|
 
 
 **Domain classes**
