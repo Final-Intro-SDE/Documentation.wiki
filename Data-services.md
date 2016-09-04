@@ -1,4 +1,17 @@
 ###Database
+
+**Tables**
+
+**Person****Type**
+
+| Column   | Data type |size| Key  |     | Column   | Data type       | Key  |
+| -------- | --------- | ------ |------|-----| -------- |---------------- |------|
+|pid|integer|-|primary||tid|integer|-|primary|
+|firstname|varchar|50|-||type|varchar|20|-|
+|lastname|varchar|50|-||measure|varchar|50|-|
+|birthdate|varchar|20|-||
+
+
 **Domain classes**
 
 In our domain, we have four classes which correspond to the four tables used in our database ie Person, Type, Healthprofile and Goal. The classes correspond to the table names eg _Person.java_ and the methods involved are the _setter_ and _getter_ methods used in data persistence
