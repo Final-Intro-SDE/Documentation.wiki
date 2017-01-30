@@ -18,4 +18,4 @@ This service receives calls from the User interface android application and its 
 |distance|GET|/miles/{mls}|authentication string|distance run|Calls runkeeper service|
 |delPersonGol |DELETE|/goal/{gid}|goal id|Json String array|Delete a particular goal|
 | randInt |  none    | none    |two integers(min, max)| integer|Get a random number within a range but include range values|
-|picture|  GET    | /pic/{mls}   |String|link to flickr|Get an image from flickr|
+|picture|  GET    | /pic/{mls}   |String|link to flickr|Call flickr service|
