@@ -15,7 +15,7 @@ This service receives calls from the User interface android application and its 
 |addgoal|POST|/goal  |Json String array of user goal|Json String array|Save a person's goal|
 |getMeasure|GET|/measure|    none |Json String array|Get measure types saved|
 |getPersonGol|GET|/goal/{pid}|person id|Json String array|Get a person's goals|
-|distance|GET|/miles/{mls}|data from runkeeper|image path and message|Calculates distance left to achieve goal and motivates user|
+|distance|GET|/miles/{mls}|authentication string|distance run|Calls runkeeper service|
 |delPersonGol |DELETE|/goal/{gid}|goal id|Json String array|Delete a particular goal|
 | randInt |  none    | none    |two integers(min, max)| integer|Get a random number within a range but include range values|
-|getImage|  none    | none    |integer|link to flickr|Get an image from flickr|
+|picture|  GET    | /pic/{mls}   |String|link to flickr|Get an image from flickr|
