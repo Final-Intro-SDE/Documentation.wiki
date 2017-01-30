@@ -86,23 +86,20 @@ This service is responsible for handling all data related requests ie persistenc
 
 **Adaptor services**
 
-This includes external data sources which have data used in the application. Specifically two sources are used ie RUnkeeper and Flickr
-A link to the Flickr data source is; https://api.flickr.com/services/rest/?method=flickr.people.getPhotos&user_id=144072969@N04
+This includes external data sources which have data used in the application. 
+**Runkeeper**
+This service is used to retrieve information about the distance covered when a user runs. This is recorded using the runkeeper application and access to this data is made possible by the runkeeperapi. The link to the service is; https://quiet-taiga-62056.herokuapp.com/sdelab/runkip/authc/
 
-It returns the xml below
 
-`<rsp stat="ok">
-<photos page="1" pages="1" perpage="100" total="10"><photo id="29286191546" owner="144072969@N04" secret="e416446571" server="8716" farm="9" title="sweatz" ispublic="1" isfriend="0" isfamily="0"/>
-<photo id="29241289811" owner="144072969@N04" secret="9877a3e0f7" server="8549" farm="9" title="sweat9" ispublic="1" isfriend="0" isfamily="0"/><photo id="29241289191" owner="144072969@N04" secret="a53f81998b" server="8478" farm="9" title="sweat8" ispublic="1" isfriend="0" isfamily="0"/>
-<photo id="29286191706" owner="144072969@N04" secret="8c326b13a9" server="8031" farm="9" title="sweat7" ispublic="1" isfriend="0" isfamily="0"/><photo id="29286192336" owner="144072969@N04" secret="e16f8c33c0" server="8484" farm="9" title="sweat6" ispublic="1" isfriend="0" isfamily="0"/>
-<photo id="29245442135" owner="144072969@N04" secret="6b2ca0c413" server="8085" farm="9" title="sweat5" ispublic="1" isfriend="0" isfamily="0"/>
-<photo id="29245442255" owner="144072969@N04" secret="56524ea7d9" server="8484" farm="9" title="sweat4" ispublic="1" isfriend="0" isfamily="0"/>
-<photo id="29245442355" owner="144072969@N04" secret="73e2edf814" server="8084" farm="9" title="sweat3" ispublic="1" isfriend="0" isfamily="0"/>
-<photo id="29245442465" owner="144072969@N04" secret="41aac63911" server="8045" farm="9" title="sweat2" ispublic="1" isfriend="0" isfamily="0"/>
-<photo id="28624712173" owner="144072969@N04" secret="0e58a74aac" server="8486" farm="9" title="sweat1" ispublic="1" isfriend="0" isfamily="0"/>
-</photos>
-</rsp>`
 
-For Runkeeper, there is no direct link since it requires a user to login.
+**Flickr service**
+This service is used to get images (rewards) from flickr. The link to the service is; https://hidden-savannah-56220.herokuapp.com/sdelab/flicka/miles/
+
+**Methods**
+
+| Method Name   | return        | Parameters  | Description    |
+| ------------- |-------------- |-------------|---------------|
+|distance|image from flickr|distance covered and user's Id|calculates difference between distance covered and set goal, calls method to get motivation images|
+|getImage|motivation image from flickr|  id of the image|called by above method to access flickr|
 
 
