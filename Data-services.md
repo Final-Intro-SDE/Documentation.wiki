@@ -87,12 +87,22 @@ This service is responsible for handling all data related requests ie persistenc
 **Adaptor services**
 
 This includes external data sources which have data used in the application. 
+
 **Runkeeper**
+
 This service is used to retrieve information about the distance covered when a user runs. This is recorded using the runkeeper application and access to this data is made possible by the runkeeperapi. The link to the service is; https://quiet-taiga-62056.herokuapp.com/sdelab/runkip/authc/
 
+**Methods**
 
+| Method Name   | return        | Parameters  | Description    |
+| ------------- |-------------- |-------------|---------------|
+|getAccessToken2| None |authentication Code| calls a method which converts the code to acceptable parameter|
+|getAccessToken|None| authentication Code|Return an access token to runkeeperapi|
+|getTotalDistance |None|access token|get distance covered by a user of runkeeper|
+|findTotalWalkingDistance|distance covered|json array of distance from above method|Get total kistance covered in kilometers|
 
 **Flickr service**
+
 This service is used to get images (rewards) from flickr. The link to the service is; https://hidden-savannah-56220.herokuapp.com/sdelab/flicka/miles/
 
 **Methods**
